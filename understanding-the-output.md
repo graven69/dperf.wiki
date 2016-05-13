@@ -15,10 +15,10 @@ A run "complete time" (labeled "Time") is the calendar time the run finished.  I
 
 Time line  
 Seconds  
-1-------------2-------------3-------------4-------------5-------------6-------------7-------------8---   
+1-------------2-------------3-------------4-------------5-------------6-------------7  
 Runs  
-A-------------BCDA-------------BCDA-------------BCDA-------------BCDA-------------BCDA-------------BCD  
-In the above example there are 6 test runs with an interval of 1 second.  
+A-------------BCDA-------------BCDA-------------BCDA-------------BCDA-------------BCD  
+In the above example there are 5 test runs with an interval of 1 second.  
 The start time of the first run is A1.  
 B represents when the interval should have ended.  
 From B to C there is time where there may be latency and an operation needs to finish.  
@@ -27,7 +27,7 @@ The run time is the delta from A1 to C.
 The numbers are crunched and displayed which depicted in the time from C to D.  This is the time where there are no IOPS occurring.  In this example the time is extremely exaggerated to make the point.  
 The "run complete" (labeled "Time") column will display the calendar time at the instance of D.  
 When test run A2 starts, we are well past the start of calendar second 2.  
-After 6 test runs, we are at almost 8 calendar seconds.  This make the OS counters different than the dperf display.  But, remember, dperf is calculating an actual "per second" average of one second worth I/O.  It just has to stop and do math every once in a while.  
+After 5 test runs, we are at 7 calendar seconds.  This make the OS counters different than the dperf display.  But, remember, dperf is calculating an actual "per second" average of one second worth I/O.  It just has to stop and do math every once in a while.  
 
 ...Which brings me to my next point.  Simply, if you want the dperf output more closely match the OS counters, increase the interval to 10 or 30 seconds.  This greatly reduces the differences because the slack time between C and D only happen once per interval.  
 
