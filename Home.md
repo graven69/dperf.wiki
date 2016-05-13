@@ -12,4 +12,4 @@ By default, dperf uses 128k blocks (131072 bytes) and always tests in random acc
 
 Be sure to read how to [defeat caching](https://github.com/graven69/dperf/wiki/defeat-caching) to determine actual IOPS and not report the speed of your RAM!
 
-dperf provides a lot of data, to understand what you are reading, see the [decode the data](https://github.com/graven69/dperf/wiki/decode-the-data) section.
+dperf provides a lot of data, to understand what you are reading, see the [understanding the output](https://github.com/graven69/dperf/wiki/understanding-the-output) section.
