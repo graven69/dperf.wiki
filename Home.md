@@ -11,3 +11,5 @@ With that information people can begin to understand and make apples to apples c
 By default, dperf uses 128k blocks (131072 bytes) and always tests in random access.  The block size can be changed, but the access will always be random.
 
 Be sure to read how to [defeat caching](https://github.com/graven69/dperf/wiki/defeat-caching) to determine actual IOPS and not report the speed of your RAM!
+
+dperf provides a lot of data, to understand what you are reading, see the decode the data section.
